@@ -238,17 +238,17 @@ Their parameters should not be interpreted as independently validated intrinsic 
 
 ## 8. Statistical analysis
 
-Data were analyzed descriptively.
 
-For each specimen and irradiation protocol, the three technical replicates were summarized using mean values and standard deviations.
 
-Exploratory Pearson correlation coefficients were calculated in Microsoft Excel to assess the association between ITA and temperature increase at approximately 30 s of irradiation.
+For each skin specimen and irradiation protocol, the maximum surface
+temperature increase (ΔTₘₐₓ) was determined separately for each technical
+replicate. The three replicate values were summarized as the mean ±
+standard deviation.
 
-The correlation analysis used specimen-level mean values from five independent biological samples (n = 5).
+Heating and cooling curves were fitted to the mean temperature–time
+profile of the three technical replicates. No inferential statistical
+tests or correlation analyses were performed.
 
-Technical replicates were not treated as independent biological observations.
-
-Given the limited number of biological specimens, the correlations were interpreted as exploratory.
 
 ## 9. Data interpretation and limitations
 
