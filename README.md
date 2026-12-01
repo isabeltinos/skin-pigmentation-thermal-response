@@ -266,21 +266,67 @@ The results should not be directly extrapolated to in vivo conditions or used to
 
 ## 10. Ethical considerations
 
-The study was approved by the Research Ethics Committee of Ribeirão Preto Medical School, University of São Paulo.
+The study was approved by the Research Ethics Committee of Ribeirão Preto
+Medical School, University of São Paulo (CEP/FMRP-USP).
 
-- CAAE: 0630218.2.0000.5440.
-- Approval number: 3.275.034.
+- CAAE: 0630218.2.0000.5440
+- Approval number: 3.275.034
 
-Written informed consent was obtained from participants before surgery and specimen collection.
+Before surgery and specimen collection, all participants provided written
+informed consent for the research use of their surgically excised tissue.
+All procedures were conducted in accordance with institutional guidelines
+and the Declaration of Helsinki.
 
-Public sharing of experimental data must comply with applicable ethical approvals, consent conditions, and institutional requirements.
+### Consent for publication
 
-Only appropriately de-identified data authorized for sharing should be made publicly available.
+The ethics approval and written informed consent covered publication of
+the specimen photographs shown in the manuscript.
 
-## 11. Associated manuscript
+### Public sharing of experimental data
+
+Public sharing of experimental data must comply with the applicable ethics
+approval, consent conditions, and institutional requirements. Only
+appropriately de-identified data authorized for sharing should be made
+publicly available.
+
+## 11. Acknowledgements and declarations
+
+### Acknowledgements
+
+The authors thank the Interunit Program in Bioengineering (PPGIB-USP) and
+the staff of the Hospital das Clínicas (FMRP-USP) for their technical support.
+
+### Funding
+
+This study was supported by the National Council for Scientific and
+Technological Development (CNPq, grant no. 465360/2014-9) and the São Paulo
+Research Foundation (FAPESP, grant nos. 2013/07276-1 [CEPOF], 2014/50857-8
+[INCT], and 2024/00206-2).
+
+### Competing interests
+
+The authors declare no competing interests.
+
+### Data and code availability
+
+The temperature time series for each technical replicate and the code used
+to fit the temperature curves are available in this repository.
+
+### Materials availability
+
+The *ex vivo* human skin specimens are not publicly available.
+
+### Author contributions
+
+All authors contributed to the study conception and design. Isabel Cristina
+Tinos performed material preparation, data collection, and analysis, and
+wrote the first draft of the manuscript. All authors commented on earlier
+versions and read and approved the final manuscript.
+
+## 12. Associated manuscript
 
 **Title:** Surface Heating and Cooling in Ex Vivo Human Skin under 660 nm, 808 nm, and Combined Irradiation: An Exploratory Study of Associations with Skin Color
 
-**Journal:** Lasers in Medical Science
+**Journal:** *Lasers in Medical Science*
 
 **Status:** Manuscript under revision.
